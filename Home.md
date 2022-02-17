@@ -8,11 +8,15 @@ If you would like to prevent incompatibility with Settings, Developer Options pr
 
 The menu at the top includes support and donation options. The first button displays the current build number and clicking it when it turns red will install updates. The second option will save or send a logcat, depending on whether you have access to automated reports. The last two options are for PayPal and Google Play donations, respectively.
 
+![Support Image](supportitems.png)
+
 Before reporting an issue, please make sure to install any pending updates. This can be done simply by launching the settings page. A popup will appear if there is a new update. The app (and keyboard overlay) will resume once it is installed.
 
 PayPal and Google Play donations are accepted. Donations are completely optional, but are greatly appreciated and fund the creation of new features. Please keep in mind that many of these features are the driving motivation for other apps, too.
 
 ### Permissions
+
+![Permission Image](permissionitems.png)
 
 Accessibility will allow the keyboard to function. The accessibility service is strictly designed to transmit user-initiated key events. All accessibility actions are one way and do not read any information from the device.
 
@@ -21,6 +25,8 @@ Enabling accessibility will enable the "Keyboard (IME)" settings. This is used t
 Overlay permission is what allows the keyboard to appear on top of other windows. Without it, the keyboard will not be visible when using other apps. This permission is required to use the keyboard.
 
 ### UI Options
+
+![Configuration Image](keyboardoptions.png)
 
 The color bar is a theme option. Click the bar to reveal the sliders and customize your theme. There are no preset themes. The color you choose will be used throughout the various menus and icons of the cover interface.
 
