@@ -8,10 +8,9 @@ If you would like to prevent incompatibility with Settings, Developer Options pr
 
 ### Secure Lock Screen Setup
 
-Settings -> Advanced features -> Side key -> Press and hold -> Wake Bixby  
 Settings -> Lock screen -> Screen lock type -> Fingerprints -> ON  
-Settings -> Biometrics and security -> Fingerprints -> Fingerprint always on -> OFF  
-Long press power to enable Bixby prompt, say unlock, use SamSprung normally  
+(Optional) Settings -> Biometrics and security -> Fingerprints -> Fingerprint always on -> OFF  
+When launching an app, you will be prompted for fingerprint authentication
 
 ### Prevent Service Termination
 
