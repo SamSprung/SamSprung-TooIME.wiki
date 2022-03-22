@@ -57,6 +57,6 @@ Press the X at the bottom to close.
 
 Even if I should die poor, it will be with dignity.
 
-The main project is free and open source, as this functionality was never meant to be locked. This keyboard is the only paid feature. The keyboard also works with other launchers, so the fee covers the cost of testing and maintaining universal compatibility.
+The main project is free and open source, as this functionality was never meant to be locked. It does not include a keyboard, as this keyboard is the only paid feature. The keyboard also works with other launchers, so the fee covers the cost of testing and maintaining universal compatibility.
 
 There are a number of other features that are not visible when using SamSprung, but play a large role in making it run. These features, some proprietary, have been written or modified specifically for this project. Steal them if you must, but don't think it goes unnoticed.
