@@ -44,13 +44,13 @@ Sound and vibration options should be relatively obvious, but provide audible an
 
 ## SamSprung Keyboard
 
-Close the cover, launch an app, click an input box, and begin typing. It works much like the stock Android keyboard, only in a smaller window.
+Close the cover, launch an app, click an input box, and begin typing. It works much like the stock Android keyboard, only smaller.
 
-Use the direction keys at the bottom to swap between qwerty, T9, number, and handwriting keyboards. Additional pages will be added in future releases.
+Use the direction keys at the bottom to swap between qwerty, T9, number, and handwriting pages. Additional pages may be added in future versions.
 
-Press the X at the bottom to close. "DONE" will also close the keyboard, but will perform the submit action associated with the focused view.
+Press the X at the bottom to close the keyboard. "DONE" will also close the keyboard, but will perform the submit action associated with the current view. The action performed is set by the input box, not the keyboard.
 
-When using the T9 keyboard, toggle prediction using the T9 button. If disabled, press a key repeatedly to change between assigned letters.
+When using the T9 keyboard, toggle prediction using the T9 button. If disabled, press a key repeatedly to change between assigned letters. Pause briefly to choose another letter from thee same key.
 
 ## Closing Remarks
 
