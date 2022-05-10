@@ -44,7 +44,7 @@ Sound and vibration options should be relatively obvious, but provide audible an
 
 ## SamSprung Keyboard
 
-Close the cover, launch an app, click an input box, and begin typing. It works much like the stock Android keyboard, only smaller.
+Close the cover, launch an app, click an input box, and begin typing. It works much like the stock Android keyboard, only smaller. This keyboard will respond to normal requests to show a keyboard.
 
 Use the direction keys at the bottom to swap between qwerty, T9, number, and handwriting pages. Additional pages may be added in future versions.
 
