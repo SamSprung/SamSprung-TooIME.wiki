@@ -38,17 +38,19 @@ Overlay permission is what allows the keyboard to appear on top of other windows
 
 ![Configuration Image](keyboardoptions.png)
 
-The color bar is a theme option. Click the bar to reveal the sliders and customize your theme. There are no preset themes. The color you choose will be used throughout the various menus and icons of the cover interface.
+The color bar is a theme option. Click the bar to reveal the sliders and customize your theme. There are no preset themes. The color you choose will be used throughout the various menus and icons of the keyboard interface.
 
 Sound and vibration options should be relatively obvious, but provide audible and tactile feedback when keys are pressed. This only applies to the conventional keyboard keys. Other buttons are silent and do not vibrate.
 
 ## SamSprung Keyboard
 
-Close the cover, go to an app, click a text box, and start typing. It works much like the stock Android keyboard, only smaller.
+Close the cover, launch an app, click an input box, and begin typing. It works much like the stock Android keyboard, only in a smaller window.
 
-Use the direction keys at the bottom to swap between letters and the number pad. Additional pages will be added in future releases.
+Use the direction keys at the bottom to swap between qwerty, T9, number, and handwriting keyboards. Additional pages will be added in future releases.
 
-Press the X at the bottom to close.
+Press the X at the bottom to close. "DONE" will also close the keyboard, but will perform the submit action associated with the focused view.
+
+When using the T9 keyboard, toggle prediction using the T9 button. If disabled, press a key repeatedly to change between assigned letters.
 
 ## Closing Remarks
 
